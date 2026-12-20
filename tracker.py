@@ -54,6 +54,6 @@ elif choice == "1" and choice2 == "3":
     add_score_euler = input
     print(add_score_euler)
     print("score logged successfully")
-    add_entry(load_data(), "euler", add_score_euler, note="logged_euler")3
+    add_entry(load_data(), "euler", add_score_euler, note="logged_euler")
 
 
