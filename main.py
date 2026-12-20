@@ -1,9 +1,23 @@
 import json
 import datetime
-current_date = datetime.datetime.today().isoformat()
+
+data = {
+"zetamac": [
+{ "date": "2026-12-18", "score": 32, "note": "warm-up" }
+],
+"euler": [
+{ "date": "2026-12-18", "score": 1, "note": "Problem 1 - loop version" }
+],
+"dsa": [
+{ "date": "2026-12-18", "score": 1, "note": "Problem 1 - loop version" }
+]
+}
+
 
 with open("data.json", "w") as f:
-    json.dump(current_date , f)
+    json.dump(data, f , indent=4)
+
+
 
 print(f"Hello User")
 choice = input("Choose an Option(1-2)[Log Score , exit]:").strip().lower()
