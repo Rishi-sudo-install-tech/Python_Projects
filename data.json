@@ -1,23 +1,23 @@
 {
-    "zetamac": [
+    "zetmac": [
         {
-            "date": "",
-            "score": "",
-            "note": ""
-        }
-    ],
-    "euler": [
-        {
-            "date": "",
-            "score": "",
-            "note": ""
+            "date": "2026-12-20",
+            "score": "1",
+            "note": "logged"
         }
     ],
     "dsa": [
         {
-            "date": "",
-            "score": "",
-            "note": ""
+            "date": "2026-12-20",
+            "score": "23",
+            "note": "logged_dsa"
+        }
+    ],
+    "euler": [
+        {
+            "date": "2026-12-20",
+            "score": "32",
+            "note": "logged_euler"
         }
     ]
 }
